@@ -1,0 +1,128 @@
+[
+  {
+    "text": "Esto",
+    "startMs": 300,
+    "endMs": 600,
+    "timestampMs": 450,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 670,
+    "endMs": 880,
+    "timestampMs": 775,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 950,
+    "endMs": 1160,
+    "timestampMs": 1055,
+    "confidence": null
+  },
+  {
+    "text": " ejemplo.",
+    "startMs": 1230,
+    "endMs": 1710,
+    "timestampMs": 1470,
+    "confidence": null
+  },
+  {
+    "text": " Blender",
+    "startMs": 2310,
+    "endMs": 2745,
+    "timestampMs": 2527,
+    "confidence": null
+  },
+  {
+    "text": " dibuja",
+    "startMs": 2815,
+    "endMs": 3205,
+    "timestampMs": 3010,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 3275,
+    "endMs": 3485,
+    "timestampMs": 3380,
+    "confidence": null
+  },
+  {
+    "text": " imagen",
+    "startMs": 3555,
+    "endMs": 3945,
+    "timestampMs": 3750,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 4015,
+    "endMs": 4180,
+    "timestampMs": 4097,
+    "confidence": null
+  },
+  {
+    "text": " Remotion",
+    "startMs": 4250,
+    "endMs": 4730,
+    "timestampMs": 4490,
+    "confidence": null
+  },
+  {
+    "text": " pinta",
+    "startMs": 4800,
+    "endMs": 5145,
+    "timestampMs": 4972,
+    "confidence": null
+  },
+  {
+    "text": " cada",
+    "startMs": 5215,
+    "endMs": 5515,
+    "timestampMs": 5365,
+    "confidence": null
+  },
+  {
+    "text": " palabra",
+    "startMs": 5585,
+    "endMs": 6020,
+    "timestampMs": 5802,
+    "confidence": null
+  },
+  {
+    "text": " cuando",
+    "startMs": 6090,
+    "endMs": 6480,
+    "timestampMs": 6285,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 6550,
+    "endMs": 6760,
+    "timestampMs": 6655,
+    "confidence": null
+  },
+  {
+    "text": " voz",
+    "startMs": 6830,
+    "endMs": 7085,
+    "timestampMs": 6957,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 7155,
+    "endMs": 7365,
+    "timestampMs": 7260,
+    "confidence": null
+  },
+  {
+    "text": " dice.",
+    "startMs": 7435,
+    "endMs": 7780,
+    "timestampMs": 7607,
+    "confidence": null
+  }
+]

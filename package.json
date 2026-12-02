@@ -1,0 +1,45 @@
+{
+  "name": "orbithia-shorts",
+  "version": "1.0.0",
+  "description": "Workflow for vertical YouTube Shorts: Blender scenes, ElevenLabs narration and Remotion subtitles, overlays and audio",
+  "repository": {},
+  "license": "UNLICENSED",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "private": true,
+  "dependencies": {
+    "@remotion/captions": "4.0.541",
+    "@remotion/cli": "4.0.541",
+    "@remotion/google-fonts": "4.0.541",
+    "@remotion/install-whisper-cpp": "4.0.541",
+    "@remotion/media": "4.0.541",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.541"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.541",
+    "@types/node": "22.20.5",
+    "@types/react": "19.3.0",
+    "@types/web": "0.0.166",
+    "eslint": "10.12.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "upgrade": "remotion upgrade",
+    "lint": "eslint src && tsc",
+    "whisper:install": "node tools/install-whisper.mts",
+    "transcribe": "node tools/transcribe.mts",
+    "voiceover": "node --env-file-if-exists=.env tools/generate-voiceover.mts",
+    "blender": "blender -b --factory-startup --python-exit-code 1 -P",
+    "patch-voiceover": "node --env-file-if-exists=.env tools/patch-voiceover.mts",
+    "stills": "node tools/render-stills.mts"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}

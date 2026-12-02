@@ -1,0 +1,23 @@
+node_modules
+dist
+.DS_Store
+
+# API keys and the voice ID live here. Never commit it.
+.env
+
+# Rendered frames and videos, and generated narration and music.
+# The folders stay (public/audio and public/blender link to them), their contents do not.
+out/*
+!out/blender/
+out/blender/*
+!out/blender/.gitkeep
+audio/*
+!audio/.gitkeep
+
+# Whisper.cpp build and models (several GB, reinstall with `npm run whisper:install`).
+whisper.cpp/
+*.16k.wav
+
+# Python bytecode from the Blender scripts.
+__pycache__/
+*.pyc
